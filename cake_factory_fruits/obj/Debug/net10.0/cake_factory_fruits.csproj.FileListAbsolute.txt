@@ -1,0 +1,14 @@
+C:\cake_factory_fruits\cake_factory_fruits\bin\Debug\net10.0\cake_factory_fruits.exe
+C:\cake_factory_fruits\cake_factory_fruits\bin\Debug\net10.0\cake_factory_fruits.deps.json
+C:\cake_factory_fruits\cake_factory_fruits\bin\Debug\net10.0\cake_factory_fruits.runtimeconfig.json
+C:\cake_factory_fruits\cake_factory_fruits\bin\Debug\net10.0\cake_factory_fruits.dll
+C:\cake_factory_fruits\cake_factory_fruits\bin\Debug\net10.0\cake_factory_fruits.pdb
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\cake_factory_fruits.GeneratedMSBuildEditorConfig.editorconfig
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\cake_factory_fruits.AssemblyInfoInputs.cache
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\cake_factory_fruits.AssemblyInfo.cs
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\cake_factory_fruits.csproj.CoreCompileInputs.cache
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\cake_factory_fruits.dll
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\refint\cake_factory_fruits.dll
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\cake_factory_fruits.pdb
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\cake_factory_fruits.genruntimeconfig.cache
+C:\cake_factory_fruits\cake_factory_fruits\obj\Debug\net10.0\ref\cake_factory_fruits.dll
